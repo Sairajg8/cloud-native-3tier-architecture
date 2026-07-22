@@ -15,16 +15,16 @@ A production-grade, containerized **3-tier application** deployed on **Kubernete
 ## 📸 Live Application Screenshots
 
 ### ✅ All Pods Running Successfully
-![image alt](https://github.com/Sairajg8/cloud-native-3tier-architecture/blob/e9c9af6808618868fdd114d384f058d28113261f/Screenshot%202026-07-22%20161143.png)
-*All 6 pods running successfully across 3 tiers with proper health status*
+![Pods Running](Screenshot%202026-07-22%20161143.png)
+*All 6 pods running successfully across 3 tiers*
 
 ### 🔌 Services Configuration
-![image alt](https://github.com/Sairajg8/cloud-native-3tier-architecture/blob/e9c9af6808618868fdd114d384f058d28113261f/Screenshot%202026-07-22%20161207.png)
-*Service networking with ClusterIP for internal communication and NodePort for external access*
+![Services](Screenshot%202026-07-22%20161207.png)
+*Service networking configuration*
 
-### 🎯 Working Application
-![image alt](https://github.com/Sairajg8/cloud-native-3tier-architecture/blob/e9c9af6808618868fdd114d384f058d28113261f/Screenshot%202026-07-22%20161029.png)
-*Live application successfully retrieving data from MongoDB database*
+###  Working Application
+![Application](Screenshot%2026-07-22%20161029.png)
+*Live application retrieving data from MongoDB*
 
 ---
 
