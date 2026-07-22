@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3-Tier Architecture</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin: 10px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #output {
+            background-color: #f4f4f4;
+            padding: 20px;
+            border-radius: 5px;
+            text-align: left;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🚀 My 3-Tier Application</h1>
+    <p>Frontend → Backend → MongoDB</p>
+    
+    <button onclick="getData()"> Get Data from Database</button>
+    <button onclick="addData()"> Add Sample Data</button>
+    
+    <div id="output">Click a button to interact with the database...</div>
+
+    <script>
+        async function getData() {
+            try {
+                const response = await fetch('/api/data');
+                const data = await response.json();
+                document.getElementById('output').innerText = 
+                    'Data from database:\n' + JSON.stringify(data, null, 2);
+            } catch (error) {
+                document.getElementById('output').innerText = 
+                    'Error: ' + error.message;
+            }
+        }
+
+        async function addData() {
+            try {
+                const response = await fetch('/api/data', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        name: 'Item ' + Date.now(),
+                        timestamp: new Date().toISOString()
+                    })
+                });
+                const result = await response.json();
+                document.getElementById('output').innerText = 
+                    'Added new item:\n' + JSON.stringify(result, null, 2);
+            } catch (error) {
+                document.getElementById('output').innerText = 
+                    'Error: ' + error.message;
+            }
+        }
+    </script>
+</body>
+</html>
