@@ -29,9 +29,7 @@ A production-grade, containerized **3-tier application** deployed on **Kubernete
 
 ---
 
-<img width="1018" height="138" alt="ap2" src="https://github.com/user-attachments/assets/2fc98953-bcc2-450d-b1c4-6e98a9a40192" />
-<img width="1907" height="862" alt="ap" src="https://github.com/user-attachments/assets/ca1f2dbc-7b1f-4328-a2d3-bb8f1b6503e7" />
-<img width="1452" height="182" alt="ap1" src="https://github.com/user-attachments/assets/bfd95ec4-fd8e-4abf-b4c1-77d84d23af38" />
+
 
 ## 🏗️ Architecture Overview
 
