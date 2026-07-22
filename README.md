@@ -15,7 +15,8 @@ A production-grade, containerized **3-tier application** deployed on **Kubernete
 ## 📸 Live Application Screenshots
 
 ### ✅ All Pods Running Successfully
-![Pods Running](Screenshot%202026-07-22%20161143.png)
+![Pods Running](ap1.png)<img width="1452" height="182" alt="ap1" src="https://github.com/user-attachments/assets/fb1c34eb-3646-4956-a929-4a80daa02579" />
+
 *All 6 pods running successfully across 3 tiers*
 
 ### 🔌 Services Configuration
